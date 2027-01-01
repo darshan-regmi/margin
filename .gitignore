@@ -11,3 +11,7 @@ build/
 
 # Local tooling
 .claude/settings.local.json
+
+# Firestore rules tests
+node_modules/
+*-debug.log

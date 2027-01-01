@@ -1,0 +1,4 @@
+# Neither install script is needed to run the tests.
+allowBuilds:
+  '@firebase/util': false
+  protobufjs: false
